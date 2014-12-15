@@ -1,5 +1,3 @@
-## Installing dependencies on Windows machines
-
 ### Required Software
 In order to generate tiles with gdal2tiles_parallel.py or package tiles with tiles2gpkg_parallel.py on a Windows machine, the following software must first be installed.  The order in which you install these software packages is critical!
 
